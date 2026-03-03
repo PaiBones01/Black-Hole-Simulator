@@ -1,0 +1,58 @@
+body {
+  background: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.controls {
+  margin: 10px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+canvas {
+  background: radial-gradient(circle, #000 70%, #111 100%);
+  border: 1px solid white;
+  cursor: crosshair;
+}
+
+#debugPanel {
+  width: 280px;
+  height: 600px;
+  background: rgba(10, 10, 20, 0.9);
+  border: 1px solid rgb(60, 252, 7); /* borda neon azul */
+  box-shadow: 0 0 15px rgb(68, 255, 0); /* brilho futurista */
+  color: rgb(40, 232, 10);
+  font-family: "Courier New", monospace;
+  padding: 15px;
+  margin-left: 15px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+#debugPanel h2 {
+  font-size: 16px;
+  color: #ff0;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ff0;
+  padding-bottom: 5px;
+}
+
+#debugPanel .metric {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+#debugPanel .label {
+  color: #fff;
+  font-weight: bold;
+}
+
+#debugPanel .value {
+  color: #0f0;
+}
